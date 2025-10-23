@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @tyoshitake1014
 - 👀 I’m interested in Numerical Calculation
-- 🌱 I’m currently learning python, C++ and Rust
+- 🌱 I’m currently learning python, PHP and Kotlin
 
 <!---
 tyoshitake1014/tyoshitake1014 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
